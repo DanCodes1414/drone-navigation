@@ -1,0 +1,4 @@
+[flake8]
+ignore = W191, E701
+exclude = .git,__pycache__,docs/source/conf.py,old,build,venv,.venv,scheduler.py
+max-line-length = 120
